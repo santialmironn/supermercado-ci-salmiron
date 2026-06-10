@@ -12,16 +12,16 @@ El proyecto fue adaptado para incorporar pruebas unitarias automatizadas y un fl
 ## Estructura del proyecto
 
 ```text
-├── .github/
-│   └── workflows/
-│       └── ci.yml
-│
-├── .gitignore
-├── README.md
-├── requirements.txt
-├── procesamiento_compras.py
-├── test_procesamiento_compras.py
-└── COMPRAS_supermercado_desordenado_solo_sucursal.csv
+├── .github/ 
+│ └── workflows/ 
+│ └── ci.yml 
+│ 
+├── .gitignore 
+├── COMPRAS_supermercado_desordenado_solo_sucursal.csv 
+├── README.md 
+├── procesamiento_compras.py 
+├── requirements.txt 
+└── test_procesamiento_compras.py
 ```
 
 ## Instalación
@@ -55,6 +55,7 @@ Para ejecutar las pruebas unitarias:
 ```bash
 pytest
 ```
+Si las pruebas se ejecutan correctamente, la terminal mostrará un resultado indicando que todos los tests pasaron.
 
 ## Integración Continua
 
