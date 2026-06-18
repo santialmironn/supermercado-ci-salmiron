@@ -21,7 +21,7 @@ def calcular_importe(cantidad, precio):
     if precio <= 0:
         raise ValueError("El precio debe ser mayor a cero")
 
-    return cantidad * precio
+    return cantidad + precio
 
 
 def validar_registro(registro):
